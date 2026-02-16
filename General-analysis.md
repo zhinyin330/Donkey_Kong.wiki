@@ -18,9 +18,10 @@ gzdhmj,k.jh
 
 ## Original creators
 dfdsf
-## release date
+## Release date
 dfgbhn
-## history of versions
+## History of versions
+sdfghnmjujyhgt
 
 # External Links
 mhngfdadwerthyj
