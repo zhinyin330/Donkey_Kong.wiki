@@ -1,7 +1,7 @@
 ## **Content**
 ***
 * [Narrative structure](#narrative-structure)
-* [Analysis of each level](#analysis-of-each-level) *[Stage 1](#stage-1)
+* [Analysis of each level](#analysis-of-each-level) * [Stage 1](#stage-1)
 * 
 * 
 
