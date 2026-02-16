@@ -6,18 +6,20 @@ In the game, players control a character originally known as “Jumpman” (late
 
 It was one of the earliest platform games and marked the first appearance of Mario, who would later become Nintendo’s most famous character.
 
-![alt](https://static.wikia.nocookie.net/mario/images/8/8e/Jumpman_y_donkey_kong.png/revision/latest?cb=20170324221259&path-prefix=es)
+![alt](https://static.wikia.nocookie.net/mario/images/8/8e/Jumpman_y_donkey_kong.png/revision/latest?cb=2017032422125https://github.com/zhinyin330/Donkey_Kong/wiki/_new9&path-prefix=es)
 
 ## **Team members**
 ***
 * Zhiyi Zhou
-- Code
-- [zhinyin330](url)
+> Code
+> [zhinyin330](url)
+
 
 * Xueheng Wang
-- Art/Managment
-- [(...)](url)
+> Art/Managment
+> [(...)](url)
+
 
 * Diyang Zhou
-- Design
-- [tomDyzu(url)
+> Design
+> [tomDyzu(url)
