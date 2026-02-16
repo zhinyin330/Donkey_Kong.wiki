@@ -10,7 +10,7 @@
 ![alt](https://upload.wikimedia.org/wikipedia/en/1/14/Donkey_Kong_flier.jpg)
 
 # Similar games 
-dfghj
+[Super Mario](https://es.wikipedia.org/wiki/Super_Mario) (1983), developed by Nintendo, is considered a spiritual successor to Donkey Kong. In this game, players control Mario and Luigi, navigating a single-screen stage where they jump, defeat enemies, and avoid traps. It builds upon the jump-and-avoid mechanics established in Donkey Kong, while adding a new multiplayer element, allowing two players to control Mario and Luigi cooperatively.
 
 # Technical Profile 
 dsghtjk,l.
