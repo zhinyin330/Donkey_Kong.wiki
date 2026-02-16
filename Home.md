@@ -10,16 +10,14 @@ It was one of the earliest platform games and marked the first appearance of Mar
 
 ## **Team members**
 ***
-* Zhiyi Zhou
+Zhiyi Zhou
 > Code
 > [zhinyin330](url)
 
-
-* Xueheng Wang
+Xueheng Wang
 > Art/Managment
 > [(...)](url)
 
-
-* Diyang Zhou
+Diyang Zhou
 > Design
 > [tomDyzu](url)
