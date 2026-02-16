@@ -1,7 +1,8 @@
 ## **Content**
 ***
 1. [Narrative structure](#narrative-structure)
-2.
+2. [Analysis of each level](#analysis-of-each-level)
+* * [Stage 1](#stage-1)
 3.
 4.
 
@@ -13,4 +14,9 @@ DONKEY KONG is a simple story where there is a hero who saves the princess form 
 
 ## **Analysis of each level**
 ***
-In 
+The game has four levels in total, but because of the limited storage space on the early NES cartridges, it was only 3 stages. Later, they finaly add the fourth. To get the highest score, the player has to prioritize high-risk actions such as jumping over barrels, destroying obstacles with the hammer or collecting objects. Below we explain in more detail.
+# **Stage 1**
+***
+aaa
+
+
