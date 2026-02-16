@@ -1,5 +1,9 @@
 Donkey Kong
-
 ***
+Donkey Kong was devoluped by Shigeru Miyamoto and was released by Nintendo in 1981 for arcade machines.
+
+In the game, players control a character originally known as “Jumpman” (later named Mario), who must rescue a woman named Pauline from a giant ape called Donkey Kong. The gameplay involves climbing ladders, jumping over rolling barrels, and avoiding obstacles across several platform-style levels.
+
+It was one of the earliest platform games and marked the first appearance of Mario, who would later become Nintendo’s most famous character.
 
 ## [Tema 1](https://github.com/zhinyin330/wiki1/wiki/tema1)
