@@ -16,5 +16,5 @@ dsghtjk,l.
 ## History of the game 
 gzdhmj,k.jh
 
-# External Links
+## External Links
 mhngfdadwerthyj
