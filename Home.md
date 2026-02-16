@@ -22,4 +22,4 @@ It was one of the earliest platform games and marked the first appearance of Mar
 
 * Diyang Zhou
 > Design
-> [tomDyzu(url)
+> [tomDyzu](url)
