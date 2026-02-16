@@ -1,8 +1,8 @@
-1. [Genre](#Genre)
-2. [Similar games](#Similar-games)
-3. [Technical Profile](#Technical-Profile)
-4. [History of the game](#History-of-the-game)
-5. [External Links](#External-Links)
+1. [Genre](#genre)
+2. [Similar games](#similar-games)
+3. [Technical Profile](#technical-profile)
+4. [History of the game](#history-of-the-game)
+5. [External Links](#external-links)
 
 ## Genre
 sdfghj
