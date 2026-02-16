@@ -7,5 +7,6 @@ In the game, players control a character originally known as “Jumpman” (late
 It was one of the earliest platform games and marked the first appearance of Mario, who would later become Nintendo’s most famous character.
 
 ![alt](https://m.media-amazon.com/images/M/MV5BODM2NjZkZWEtZDZmNC00ZDg3LTgzNGItYmI0ZjllYjJiMTBjXkEyXkFqcGc@._V1_.jpg)
+![alt](https://static.wikia.nocookie.net/mario/images/8/8e/Jumpman_y_donkey_kong.png/revision/latest?cb=20170324221259&path-prefix=es)
 
 ## [Tema 1](https://github.com/zhinyin330/wiki1/wiki/tema1)
