@@ -1,4 +1,4 @@
-1. Genre 
+1. [Genre](# Genre)
 2. Similar games 
 3. Technical Profile 
 4. History of the game 
