@@ -2,7 +2,7 @@
 ***
 1. [Narrative structure](#narrative-structure)
 2. [Analysis of each level](#analysis-of-each-level)
-> [Stage 1](#stage-1)
+* > [Stage 1](#stage-1)
 3. 
 4. 
 
