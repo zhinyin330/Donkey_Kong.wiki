@@ -1,6 +1,6 @@
 ## **Content**
 ***
-(...)
+1. [Narrative structure](narrative-structure)
 
 ## **Narrative structure**
 ***
