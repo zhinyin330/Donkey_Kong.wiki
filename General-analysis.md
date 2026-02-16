@@ -5,7 +5,8 @@
 5. [External Links](#external-links)
 
 # Genre
-sdfghj
+Donkey Kong is a pioneering [platformer](https://en.wikipedia.org/wiki/Platformer) where the player controls a character navigating obstacles and jumping between platforms to reach the end of each level. The game’s mechanics involve avoiding hazards like barrels and enemies while completing stages. This type of game requires quick reflexes, strategic planning, and a good memory of level layouts and enemy patterns.
+
 
 # Similar games 
 dfghj
