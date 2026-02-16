@@ -16,11 +16,11 @@ dsghtjk,l.
 # History of the game 
 gzdhmj,k.jh
 
-##Original creators
+## Original creators
 dfdsf
-##release date
+## release date
 dfgbhn
-##history of versions
+## history of versions
 
 # External Links
 mhngfdadwerthyj
