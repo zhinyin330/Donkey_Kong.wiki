@@ -4,17 +4,17 @@
 4. [History of the game](#history-of-the-game)
 5. [External Links](#external-links)
 
-## Genre
+# Genre
 sdfghj
 
-## Similar games 
+# Similar games 
 dfghj
 
-## Technical Profile 
+# Technical Profile 
 dsghtjk,l.
 
-## History of the game 
+# History of the game 
 gzdhmj,k.jh
 
-## External Links
+# External Links
 mhngfdadwerthyj
