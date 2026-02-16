@@ -27,6 +27,6 @@ Diyang Zhou
 1.[General analysis](url)
 2.[Design](url)
 3.[UI](url)
-4.
-5.
-6.
+4.[Audio](url)
+5.[Art](url)
+6.[Extenal links](url)
