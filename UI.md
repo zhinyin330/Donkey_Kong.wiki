@@ -4,7 +4,6 @@
 * [Sprite sheet of all the UI elements](https://github.com/zhinyin330/Donkey_Kong/wiki/UI#Sprite-sheet-of-all-the-UI-elements)
 
 # Workflow of menus
-high scores, end game, etc.
 As most Arcade games, Donkey Kong its a low-quantity menu game and UI elements. Donkey Kong has a main menu where we see the title of the game, a sprite of Donkey Kong and a score and high score texts.  
 
 <img src="https://www.mariouniverse.com/wp-content/img/sprites/arc/dk/title.png">
@@ -17,7 +16,10 @@ When you lose a new menu pops up where you have to write your name and if you ha
  
 <img src="https://www.mariouniverse.com/wp-content/img/sprites/arc/dk/font-rankings.png">
 
+*Donkey Kong Menu screens*
+
 # HUD Analysis
 each area of the in-game UI should be explained.
+Like it was before said, Donkey Kong its a low-quantity UI elements game. While you play the only UI elements you'll see are the score at the top left corner, the higher score of the game in the top middle space and the level you're at at the top right corner. 
 # Sprite sheet of all the UI elements
 typos, buttons, bars, icons, etc.
