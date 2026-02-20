@@ -21,15 +21,13 @@ The game has four levels in total, but because of the limited storage space on t
 | ------------- | ------------- | ------------- | 
 | ![alt](https://images.seeklogo.com/logo-png/46/2/donkey-kong-8-bit-logo-png_seeklogo-462067.png) | Donkey Kong  | A brown gorilla, the antiprotagonist  | 
 | ![alt](https://64.media.tumblr.com/tumblr_m8zvxk8UDG1re8zjko1_1280.pnj)  | Jumpman (Mario)  | A carpenter, the protagonist  | 
-| Content Cell  | Content Cell  | Content Cell  | 
+| ![alt](https://art.pixilart.com/9a812d415b83a0a.png)  | Pauline | A princess, the victim | 
 
-### **Objects**
-***
-**Characters**
+**Objects**
 | Appearance  | Name | Description | 
 | ------------- | ------------- | ------------- | 
 | ![alt](https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Barril%20azul.png) | 
-Special barrel  | A brown gorilla, the antiprotagonist  | 
-| ![alt](https://64.media.tumblr.com/tumblr_m8zvxk8UDG1re8zjko1_1280.pnj)  | Jumpman (Mario)  | A carpenter, the protagonist  | 
+Special barrel  | It's the classic barrel that Donkey Kong throws from the top of the structure. It rolls across the platforms. It can roll down the stairs. It's the most common obstacle in the game. Mario must jump over it to score points. | 
+| ![alt](https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/barril_marron.png)  | Brown barrel  | It's the standard version of the barrel. Donkey Kong also throws it. It moves by rolling along the beams. It can change direction depending on the incline. It represents the main hazard on the first level.  | 
+| ![alt](https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Espiritu_de_fuego.png)  | Fireball  | Content Cell  | 
 | Content Cell  | Content Cell  | Content Cell  | 
-
