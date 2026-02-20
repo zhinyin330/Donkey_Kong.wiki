@@ -1,5 +1,6 @@
 
 ***
+
 1. [Genre](#genre)
 2. [Similar games](#similar-games)
 3. [History of the game](#history-of-the-game)
