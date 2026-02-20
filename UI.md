@@ -25,5 +25,7 @@ As mentioned before, Donkey Kong is a game with very few UI elements. While play
 
 <img src="https://www.mariouniverse.com/wp-content/img/sprites/arc/dk/stages-2.png">
 
+*Donkey kong In-game screen*
+
 # Sprite sheet of all the UI elements
 typos, buttons, bars, icons, etc.
