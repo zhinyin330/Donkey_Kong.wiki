@@ -2,4 +2,7 @@
 - HUD Analysis: each area of the in-game UI should be explained.
 - Sprite sheet of all the UI elements: typos, buttons, bars, icons, etc.
 
-## 
+## Page content
+* [Workflow of menus]
+* [HUD Analysis]
+* [Sprite sheet of all the UI elements]
