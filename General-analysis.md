@@ -14,7 +14,7 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/en/4/4e/Mariobrothers.png" width="300">
 
-* [Kirby's Dream Land](https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land)
+* [Kirby's Dream Land](https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land)(1992), developed by Nintendo and HAL Laboratory, is the first game in the Kirby series. In this game, players control Kirby, a small pink hero who can inhale enemies and spit them out as projectiles. Unlike later entries in the series, Kirby does not yet copy enemy abilities, but he can float for a short time to reach higher platforms. Set in the peaceful land of Dream Land, the game follows Kirby as he sets out to recover the stolen food of his homeland from King Dedede. 
 
 <img src="https://upload.wikimedia.org/wikipedia/en/6/6a/Kirbys-dream-land-gameboy-boxart.png" width="300">
 
