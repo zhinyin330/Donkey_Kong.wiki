@@ -3,6 +3,6 @@
 - Sprite sheet of all the UI elements: typos, buttons, bars, icons, etc.
 
 ## Page content
-* [Workflow of menus]
+* [Workflow of menus](https://github.com/zhinyin330/Donkey_Kong/wiki/UI#Workflow-of-menus)
 * [HUD Analysis]
 * [Sprite sheet of all the UI elements]
