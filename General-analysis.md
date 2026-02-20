@@ -12,7 +12,7 @@
 # Similar games 
 * [Mario Broso](https://en.wikipedia.org/wiki/Mario_Bros.) (1983), developed by [Nintendo](https://en.wikipedia.org/wiki/Nintendo), is considered a spiritual successor to Donkey Kong. In this game, players control [Mario](https://en.wikipedia.org/wiki/Mario) and [Luigi](https://en.wikipedia.org/wiki/Luigi_(character)), navigating a single-screen stage where they jump, defeat enemies, and avoid traps. It builds upon the jump-and-avoid mechanics established in Donkey Kong, while adding a new multiplayer element, allowing two players to control Mario and Luigi cooperatively.
 
-![Mario_Broso](https://upload.wikimedia.org/wikipedia/en/4/4e/Mariobrothers.png)
+<img src="https://upload.wikimedia.org/wikipedia/en/4/4e/Mariobrothers.png" width="300">
 
 * [Kirby's Dream Land](https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land)
 
@@ -22,8 +22,7 @@
 <img src="https://upload.wikimedia.org/wikipedia/en/3/36/Sonic3D.jpg" width="300">
 
 * [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
-
-![Crash_Bandicoot](https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png)
+<img src="https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png" width="300">
 
 # Technical Profile 
 dsghtjk,l.
