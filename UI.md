@@ -21,5 +21,8 @@ When you lose a new menu pops up where you have to write your name and if you ha
 # HUD Analysis
 each area of the in-game UI should be explained.
 Like it was before said, Donkey Kong its a low-quantity UI elements game. While you play the only UI elements you'll see are the score at the top left corner, the higher score of the game in the top middle space and the level you're at at the top right corner. 
+
+<img src="https://www.mariouniverse.com/wp-content/img/sprites/arc/dk/stages-2.png">
+
 # Sprite sheet of all the UI elements
 typos, buttons, bars, icons, etc.
