@@ -27,9 +27,6 @@ The game gained attention for its blend of 2D sprites and pre-rendered 3D visual
 
 <img src="https://upload.wikimedia.org/wikipedia/en/3/36/Sonic3D.jpg" width="300">
 
-* [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
-<img src="https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png" width="300">
-
 # History of the game 
 gzdhmj,k.jh
 
