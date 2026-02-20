@@ -16,7 +16,7 @@
 
 * [Kirby's Dream Land](https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land)
 
-<img src="https://upload.wikimedia.org/wikipedia/en/6/6a/Kirbys-dream-land-gameboy-boxart.png" width="300">
+<img src="https://upload.wikimedia.org/wikipedia/en/6/6a/Kirbys-dream-land-gameboy-boxart.png" width="300"  height="300">
 
 * [Sonic 3D Blast](https://en.wikipedia.org/wiki/Sonic_3D_Blast)
 <img src="https://upload.wikimedia.org/wikipedia/en/3/36/Sonic3D.jpg" width="300">
