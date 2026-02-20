@@ -4,6 +4,7 @@
 * [Analysis of the level](#analysis-of-each-level)
 * [Gameplay](#gameplay)
 * [Mechanics](#mechanics)
+* [Controls](#controls)
 
 
 
@@ -56,7 +57,9 @@ The game progresses through different phases with distinct structures. After com
 
 The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, the game ends and shows the final puntuation. The player earns points for: jumping over obstacles, collecting items and completing the level quickly (time remaining bonus).
 
-
+## **Controls**
+***
+In the original arcade version of Donkey Kong, the player has 5 control inputs in total: 4-Way Joystick that allows you to go left, right, up (climb stairs) and down (descend stairs). The joystick is a 4-way type so it does not support diagonal movements. And a button that allows the character jumps.
 
 
 
