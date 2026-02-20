@@ -14,6 +14,12 @@
 
 ![alt](https://upload.wikimedia.org/wikipedia/en/4/4e/Mariobrothers.png)
 
+* [Kirby's Dream Land](https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land)
+
+* [Sonic 3D Blast](https://en.wikipedia.org/wiki/Sonic_3D_Blast)
+
+*[Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
+
 # Technical Profile 
 dsghtjk,l.
 
