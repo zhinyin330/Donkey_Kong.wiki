@@ -10,9 +10,9 @@ As most Arcade games, Donkey Kong its a low-quantity menu game and UI elements. 
 
 *Donkey Kong Main Menu*
 
-After the main menu page we'll see a menu with a ranking of the most points ever achieved in the game as well as a text where the game makes the player choose between a two player game or a single player game. At the top of this main menu we see a counter of the last score you got and the highest score of the game. 
-While we play we also find some more menus everytime we complete a level. In this menu we'll see information such as the score you have, the level you're at and a sprite of Donkey Kong with a text that says: "How high you can get?"
-When you lose a new menu pops up where you have to write your name and if you have more points than someone in the top 5 you're name will be seen in the firts menu screen.
+After the main menu page we'll see an insert coin screen menu with a ranking of the most points ever achieved in the game as well as a counter of the last score we got and the highest score of the game. 
+While we play we also find some more menus everytime we complete a level. In this menu we'll see information such as the score you have, the level we're at and a sprite of Donkey Kong with a text that says: "How high you can get?"
+When we lose, a new menu pops up where we'll have to write our name and if we have more points than someone in the top 5 our name will be seen in the firts menu screen.
  
 <img src="https://www.mariouniverse.com/wp-content/img/sprites/arc/dk/font-rankings.png">
 
@@ -20,7 +20,7 @@ When you lose a new menu pops up where you have to write your name and if you ha
 
 # HUD Analysis
 each area of the in-game UI should be explained.
-Like it was before said, Donkey Kong its a low-quantity UI elements game. While you play the only UI elements you'll see are the score at the top left corner, the higher score of the game in the top middle space and the level you're at at the top right corner. 
+Like it was before said, Donkey Kong its a low-quantity UI elements game. While we play the only UI elements we'll see are the score at the top left corner, the higher score of the game in the top middle space and the level we're at at the top right corner. 
 
 <img src="https://www.mariouniverse.com/wp-content/img/sprites/arc/dk/stages-2.png">
 
