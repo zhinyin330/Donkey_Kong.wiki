@@ -19,8 +19,7 @@
 ![Kirby](https://upload.wikimedia.org/wikipedia/en/6/6a/Kirbys-dream-land-gameboy-boxart.png)
 
 * [Sonic 3D Blast](https://en.wikipedia.org/wiki/Sonic_3D_Blast)
-
-![Sonic](https://upload.wikimedia.org/wikipedia/en/3/36/Sonic3D.jpg)
+<img src="[图片链接](https://upload.wikimedia.org/wikipedia/en/3/36/Sonic3D.jpg)" width="300">
 
 * [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
 
