@@ -4,15 +4,16 @@
 * [Sprite sheet of all the UI elements](https://github.com/zhinyin330/Donkey_Kong/wiki/UI#Sprite-sheet-of-all-the-UI-elements)
 
 # Workflow of menus
-intro, high scores, end game, etc.
+high scores, end game, etc.
 As most Arcade games, Donkey Kong its a low-quantity menu game and UI elements. Donkey Kong has a main menu where we see the title of the game, a sprite of Donkey Kong and a score and high score texts.  
 
 <img src="https://www.mariouniverse.com/wp-content/img/sprites/arc/dk/title.png">
 
 *Donkey Kong Main Menu*
 
-ranking of the most point ever achieved in the game as well as a text where the game makes the player choose between a two player game or a single player game. At the top of this main menu we see a counter of the last score you got and the high score of the game. 
-While we play we also find some more menus everytime we complete a level. In this menu we'll see information such as the score you have, the level we're at and a sprite of Donkey King with a text that says: "How high you can get?"
+After the main menu page we'll see a menu with a ranking of the most points ever achieved in the game as well as a text where the game makes the player choose between a two player game or a single player game. At the top of this main menu we see a counter of the last score you got and the highest score of the game. 
+While we play we also find some more menus everytime we complete a level. In this menu we'll see information such as the score you have, the level you're at and a sprite of Donkey Kong with a text that says: "How high you can get?"
+When you lose a new menu pops up where you have to write your name and if you have more points than someone in the top 5 you're name will be seen in the firts menu screen.
  
 <img src="https://www.mariouniverse.com/wp-content/img/sprites/arc/dk/font-rankings.png">
 
