@@ -19,7 +19,6 @@ When we lose, a new menu pops up where we'll have to write our name and if we ha
 *Donkey Kong Menu screens*
 
 # HUD Analysis
-each area of the in-game UI should be explained.
 Like it was before said, Donkey Kong its a game with few UI elements. While we play the only UI elements we'll see are the score at the top left corner, the higher score of the game in the top middle space and the level we're at at the top right corner. 
 
 <img src="https://www.mariouniverse.com/wp-content/img/sprites/arc/dk/stages-2.png">
