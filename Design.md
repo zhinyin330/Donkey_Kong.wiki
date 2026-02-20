@@ -21,9 +21,9 @@ The game has four levels in total, but because of the limited storage space on t
 **Characters**
 | Appearance  | Name | Description | 
 | ------------- | ------------- | ------------- | 
-| <img src="https://images.seeklogo.com/logo-png/46/2/donkey-kong-8-bit-logo-png_seeklogo-462067.png" width="100" height= "100">!| Donkey Kong  | A brown gorilla, the antiprotagonist  | 
-| ![alt](https://64.media.tumblr.com/tumblr_m8zvxk8UDG1re8zjko1_1280.pnj)  | Jumpman (Mario)  | A carpenter, the protagonist  | 
-| ![alt](https://art.pixilart.com/9a812d415b83a0a.png)  | Pauline | A princess, the victim | 
+| <img src="https://images.seeklogo.com/logo-png/46/2/donkey-kong-8-bit-logo-png_seeklogo-462067.png" width="100" height= "100">| Donkey Kong  | A brown gorilla, the antiprotagonist  | 
+| <img src="https://64.media.tumblr.com/tumblr_m8zvxk8UDG1re8zjko1_1280.pnj" width="100" height= "100"> | Jumpman (Mario)  | A carpenter, the protagonist  | 
+| <img src="https://art.pixilart.com/9a812d415b83a0a.png" width="100" height= "100"> | Pauline | A princess, the victim | 
 
 **Objects**
 | Appearance  | Name | Description | 
