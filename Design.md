@@ -32,7 +32,7 @@ The game has four levels in total, but because of the limited storage space on t
 | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Barril%20azul.png" width="100" height= "100">  | Special barrel  | Barrel launched by Donkey Kong. Goes down platforms and can change direction on stairs. It damages Mario if it touches him. | 
 | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Espiritu_de_fuego.png" width="100" height= "100">  | Fireball  | Enemy that appears when the blue barrel reaches its final destination. It moves across platforms and stairs. It is unpredictable and dangerous. | 
 | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Martillo.png" width="100" height= "100">  | Hammer  | A special item that Mario can pick up. It allows him to destroy barrels and enemies for a limited time. While using it, Mario cannot climb stairs. | 
-| <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Paraguas%20(1).png" width="100" height= "100"> <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/lost_items1.png" width="100" height= "100"> <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/lost_items2.png" width="100" height= "100"> | Lost items from Pauline  | By collecting it, the player earns additional points. | 
+| <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/lost_items3.png" width="100" height= "100"> <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/lost_items1.png" width="100" height= "100"> <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/lost_items2.png" width="100" height= "100"> | Lost items from Pauline  | By collecting it, the player earns additional points. | 
 
 ## **Gameplay**
 ***
@@ -43,5 +43,20 @@ The objective is to climb a platform structure, dodging obstacles, until you rea
 ***Movement***
 
 The player controls Jumpman, who can: move left and right, climb up and down stairs and jump to avoid enemies and obstacles.
+
+***Obstacles***
+
+During each stage, different hazards appear: barrels thrown from above, fireballs that travel across the platforms and springs and moving platforms in advanced levels.
+
+***Difficulty***
+
+The game progresses through different phases with distinct structures. After completing several phases, the cycle repeats, increasing in speed and difficulty. The available time gradually decreases.
+
+***Score and Lives***
+
+The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, the game ends and shows the final puntuation. The player earns points for: jumping over obstacles, collecting items and completing the level quickly (time remaining bonus).
+
+
+
 
 
