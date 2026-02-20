@@ -9,6 +9,7 @@ Like most arcade games, Donkey Kong has very few menus and UI elements. The game
 <img src="https://www.mariouniverse.com/wp-content/img/sprites/arc/dk/title.png">
 
 *Donkey Kong Main Menu*
+
 After the main menu, an “Insert Coin” screen appears, showing a ranking of the highest scores ever achieved in the game. It also displays the last score obtained and the current high score.
 
 While playing, additional screens appear each time we complete a level. On this screen, we can see information such as our current score, the level we are on, and a sprite of Donkey Kong accompanied by the text: “How high can you get?”
