@@ -1,8 +1,7 @@
 1. [Genre](#genre)
 2. [Similar games](#similar-games)
-3. [Technical Profile](#technical-profile)
-4. [History of the game](#history-of-the-game)
-5. [External Links](#external-links)
+3. [History of the game](#history-of-the-game)
+4. [External Links](#external-links)
 
 # Genre
 [Donkey Kong](https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)) is a pioneering [platformer](https://en.wikipedia.org/wiki/Platformer) where the player controls a character navigating obstacles and jumping between platforms to reach the end of each level. The game’s mechanics involve avoiding hazards like barrels and enemies while completing stages. This type of game requires quick reflexes, strategic planning, and a good memory of level layouts and enemy patterns.
@@ -23,9 +22,6 @@
 
 * [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
 <img src="https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png" width="300">
-
-# Technical Profile 
-dsghtjk,l.
 
 # History of the game 
 gzdhmj,k.jh
