@@ -15,18 +15,22 @@ Zhiyi Zhou
 > [zhinyin330](url)
 
 Xueheng Wang
-> Art/Managment
+> Art
 > [(...)](url)
 
 Diyang Zhou
 > Design
 > [tomDyzu](url)
 
+Daniel Cepas
+> Managment
+> [(...)](url)
+
 ## **Index**
 ***
-1.[General analysis](url)
-2.[Design](url)
-3.[UI](url)
-4.[Audio](url)
-5.[Art](url)
-6.[Extenal links](url)
+1. [General analysis](url)
+2. [Design](url)
+3. [UI](url)
+4. [Audio](url)
+5. [Art](url)
+6. [Extenal links](url)
