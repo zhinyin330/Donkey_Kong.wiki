@@ -2,6 +2,8 @@
 ***
 * [Narrative structure](#narrative-structure)
 * [Analysis of the level](#analysis-of-each-level)
+* [Gameplay](#gameplay)
+* [Mechanics](#mechanics)
 
 
 
@@ -31,3 +33,14 @@ The game has four levels in total, but because of the limited storage space on t
 | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Espiritu_de_fuego.png" width="100" height= "100">  | Fireball  | Enemy that appears when the blue barrel reaches its final destination. It moves across platforms and stairs. It is unpredictable and dangerous. | 
 | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Martillo.png" width="100" height= "100">  | Hammer  | A special item that Mario can pick up. It allows him to destroy barrels and enemies for a limited time. While using it, Mario cannot climb stairs. | 
 | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Paraguas%20(1).png" width="100" height= "100"> <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/lost_items1.png" width="100" height= "100"> <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/lost_items2.png" width="100" height= "100"> | Lost items from Pauline  | By collecting it, the player earns additional points. | 
+
+## **Gameplay**
+***
+The objective is to climb a platform structure, dodging obstacles, until you reach the top where Pauline is, while Donkey Kong throws hazards to stop you. You'll have to complete 4 levels.
+
+## **Mechanics**
+***
+***Movement***
+The player controls Jumpman, who can: move left and right, climb up and down stairs and jump to avoid enemies and obstacles.
+
+
