@@ -21,11 +21,11 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/en/6/6a/Kirbys-dream-land-gameboy-boxart.png" width="300">
 
-* [Sonic 3D Blast](https://en.wikipedia.org/wiki/Sonic_3D_Blast)
-<img src="https://upload.wikimedia.org/wikipedia/en/3/36/Sonic3D.jpg" width="300">
-Sonic 3D Blast (1996), developed by Traveller’s Tales and published by Sega, is an isometric platform game in the Sonic the Hedgehog series.  Rescuing Flickies hidden inside enemies and leading them to warp rings. Unlike earlier fast-paced entries, the game emphasizes exploration and careful jumping while retaining classic elements like ring collection.
+* [Sonic 3D Blast](https://en.wikipedia.org/wiki/Sonic_3D_Blast)Sonic 3D Blast (1996), developed by Traveller’s Tales and published by Sega, is an isometric platform game in the Sonic the Hedgehog series.  Rescuing Flickies hidden inside enemies and leading them to warp rings. Unlike earlier fast-paced entries, the game emphasizes exploration and careful jumping while retaining classic elements like ring collection.
 
 The game gained attention for its blend of 2D sprites and pre-rendered 3D visuals during the transition to 3D gaming. Its stage-based design and emphasis on precise jumping also reflect the influence of Donkey Kong, particularly in its contained levels and jump-focused mechanics.
+
+<img src="https://upload.wikimedia.org/wikipedia/en/3/36/Sonic3D.jpg" width="300">
 
 * [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
 <img src="https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png" width="300">
