@@ -18,7 +18,7 @@
 
 * [Sonic 3D Blast](https://en.wikipedia.org/wiki/Sonic_3D_Blast)
 
-*[Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
+* [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
 
 # Technical Profile 
 dsghtjk,l.
