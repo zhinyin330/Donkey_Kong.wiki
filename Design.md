@@ -41,6 +41,7 @@ The objective is to climb a platform structure, dodging obstacles, until you rea
 ## **Mechanics**
 ***
 ***Movement***
+
 The player controls Jumpman, who can: move left and right, climb up and down stairs and jump to avoid enemies and obstacles.
 
 
