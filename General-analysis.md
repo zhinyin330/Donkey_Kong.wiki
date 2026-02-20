@@ -26,8 +26,18 @@ The game gained attention for its blend of 2D sprites and pre-rendered 3D visual
 
 <img src="https://upload.wikimedia.org/wikipedia/en/3/36/Sonic3D.jpg" width="300">
 
+* [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
+
+<img src="https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png" width="300">
+
 # History of the game 
-gzdhmj,k.jh
+Donkey Kong is one of the most iconic arcade games in history, developed by Nintendo and released in 1981. It introduced the world to both Donkey Kong, a giant ape, and Mario (originally called Jumpman), who must rescue a damsel in distress from the ape. The game features multiple single-screen levels, each with platforms, ladders, and obstacles that players must navigate while jumping over barrels and fireballs.
+
+Historically, Donkey Kong was groundbreaking for several reasons: it was one of the first games to feature a clear narrative with distinct characters, it introduced multi-level platforming, and it laid the foundation for the jump-and-avoid mechanics that would influence countless future platformers. Its success helped establish Nintendo as a major player in the video game industry and led to sequels, spin-offs, and the rise of Mario as a central figure in gaming culture.
+
+The game’s design philosophy—simple controls, escalating challenge, and stage-based levels—became a model for many later platform games, including Sonic 3D Blast, Crash Bandicoot, and even early entries like Kirby’s Dream Land, demonstrating the lasting influence of its mechanics on the evolution of the genre.
+
+
 
 ## Original creators
 dfdsf
