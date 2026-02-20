@@ -20,7 +20,7 @@ The game has four levels in total, but because of the limited storage space on t
 **Characters**
 | Appearance  | Name | Description | 
 | ------------- | ------------- | ------------- | 
+| ![alt](https://images.seeklogo.com/logo-png/46/2/donkey-kong-8-bit-logo-png_seeklogo-462067.png) | Donkey Kong  | A brown gorilla, the antiprotagonist  | 
+| ![alt](https://64.media.tumblr.com/tumblr_m8zvxk8UDG1re8zjko1_1280.pnj)  | Jumpman (Mario)  | A carpenter, the protagonist  | 
 | Content Cell  | Content Cell  | Content Cell  | 
-| Content Cell  | Content Cell  | Content Cell  | 
-
 
