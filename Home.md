@@ -1,6 +1,6 @@
 ## **Donkey Kong**
 ***
-Donkey Kong was devoluped by [Shigeru Miyamoto](https://nintendo.fandom.com/es/wiki/Shigeru_Miyamoto) and was released by Nintendo in 1981 for arcade machines.
+Donkey Kong was devoluped by [Shigeru Miyamoto](https://nintendo.fandom.com/es/wiki/Shigeru_Miyamoto) and was released by [Nintendo](https://www.nintendo.com/es-es/?srsltid=AfmBOoqJX022WvXldqQAq7wHnZ1R6FPDNBb8WP2TRNa5FBPfXJpJYBvP) in 1981 for arcade machines.
 
 In the game, players control a character originally known as “Jumpman” (later named Mario), who must rescue a woman named Pauline from a giant ape called Donkey Kong. The gameplay involves climbing ladders, jumping over rolling barrels, and avoiding obstacles across several platform-style levels.
 
