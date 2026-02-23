@@ -29,9 +29,7 @@ The game gained attention for its blend of 2D sprites and pre-rendered 3D visual
 
 * [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
 Crash Bandicoot (1996), developed by Naughty Dog and published by Sony Computer Entertainment, is a 3D platformer where players control Crash as he navigates linear, obstacle-filled levels. The main gameplay focuses on running, jumping, and spinning to defeat enemies, avoid traps, and collect Wumpa fruit.  
-
 Compared to Sonic 3D Blast, Crash Bandicoot focuses on fully 3D linear levels rather than isometric, angled stages. While Sonic 3D Blast emphasized exploration and guiding Flickies through maze-like platforms, Crash Bandicoot refines the platforming mechanics by offering tighter controls, faster-paced movement, and more precise jumps in fully 3D environments.   
-
 In essence, Crash Bandicoot takes the experimental 3D perspective of Sonic 3D Blast and advances it into a more polished, action-oriented 3D platforming experience, while retaining the jump-and-avoid heritage traced back to Donkey Kong.
 
 <img src="https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png" width="300">
