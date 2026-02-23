@@ -11,8 +11,8 @@
 | Stage 1 Blocks | [Stage 1 Blocks](url)
 | Hammer Time! | [text](url)
 | Stage 1 Completed | [text](url)
-| Stage 2 Leapboard | [text](url)
-| Level 4: Donkey Kong's Lair | 
+| Stage 2 Leapboard | [text](url)|
+| Level 4: Donkey Kong's Lair | [Level 4: Donkey Kong's Lair](url)|<img src="https://classicgaming.cc/classics/donkey-kong/images/donkey-kong-arcade-screen-longfall.jpg" width="100" height= "100">|
 | Stage 2 Completed | 
 | A Perfect Ending | 
 Insert Coin [Insert Coin](https://nu.vgmtreasurechest.com/soundtracks/donkey-kong-arcade/qtvzhpcs/02.%20Coin%20Inserted.mp3)
