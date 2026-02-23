@@ -66,8 +66,7 @@ In Japan, Donkey Kong was released for the Family Computer (Famicom) on July 15,
 
 Later, it was released for the Nintendo Entertainment System in North America on June 1, 1986, and in Europe on October 15, 1986. Although these versions were close to the arcade original, they removed the second stage (50m level) and some cutscenes due to limited cartridge memory.
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Shigeru_Miyamoto_20150610_%28cropped%29.jpg" width="300">
-![alt](https://upload.wikimedia.org/wikipedia/commons/9/96/Game-and-watch-ball.png)
+<img src="(https://upload.wikimedia.org/wikipedia/commons/9/96/Game-and-watch-ball.png" width="300")
 ## History of versions
 sdfghnmjujyhgt
 
