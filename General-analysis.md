@@ -45,10 +45,16 @@ Because of Donkey Kong’s success, Nintendo of America grew rapidly. This succe
 
 
 ## Original creators
-[Shigeru Miyamoto](https://nintendo.fandom.com/wiki/Shigeru_Miyamoto)
+[Shigeru Miyamoto](https://nintendo.fandom.com/wiki/Shigeru_Miyamoto) born November 16, 1952) is a Japanese video game director, producer, and designer at Nintendo, where he serves as Executive Fellow and Representative Director. He was born in Sonobe, Japan, and is widely regarded as one of the most influential and respected figures in video game history.
 
+Miyamoto created many of Nintendo’s most successful and long-running game series. His work has had a major impact on both the creative and technical sides of game development. He has been named to Time magazine’s Top 100 and was ranked the greatest video game designer of all time by IGN.
+
+Some of the famous game series he helped create include Donkey Kong, Super Mario Bros., The Legend of Zelda, F-Zero, Star Fox, Pikmin, Excitebike, Pilotwings, Mole Mania, and Nintendogs.
+
+Because of his creativity and influence, fans often call him the “Stan Lee” or “Walt Disney” of video games.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Shigeru_Miyamoto_20150610_%28cropped%29.jpg" width="300">
+
 ## Release date
 dfgbhn
 ## History of versions
