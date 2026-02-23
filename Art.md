@@ -17,3 +17,8 @@ The next images are two covers for consoles. The first one is for Intellivision 
 | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Donkey_Kong_-_Intellivision_artwork.png" width="200" height= "200"> | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Donkey_Kong_-_Atari_2600_artwork.png" width="200" height= "200"> |
 | ------------- | ------------- |
 | Atari 2600  | Intellivision |
+
+Nintendo also used it to promote their video game.
+
+| <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/DK_-_NES_artwork.png" width="200" height= "200"> | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/DK_Arcade_Flyer_Front.jpg" width="200" height= "200"> | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/Donkey_Kong_Arcade_side_art.png" width="200" height= "200"> |
+| ------------- | ------------- | ------------- |
