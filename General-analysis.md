@@ -35,12 +35,13 @@ In essence, Crash Bandicoot takes the experimental 3D perspective of Sonic 3D Bl
 <img src="https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png" width="300">
 
 # History of the game 
-Donkey Kong is one of the most iconic arcade games in history, developed by Nintendo and released in 1981. It introduced the world to both Donkey Kong, a giant ape, and Mario (originally called Jumpman), who must rescue a damsel in distress from the ape. The game features multiple single-screen levels, each with platforms, ladders, and obstacles that players must navigate while jumping over barrels and fireballs.
+Donkey Kong was created after Shigeru Miyamoto was asked by Nintendo to redesign a poorly selling arcade game called Radar Scope for the American market. The new game became a huge success and was one of the best-selling arcade machines of its time. It helped Nintendo become a major company in the video game industry.
 
-Historically, Donkey Kong was groundbreaking for several reasons: it was one of the first games to feature a clear narrative with distinct characters, it introduced multi-level platforming, and it laid the foundation for the jump-and-avoid mechanics that would influence countless future platformers. Its success helped establish Nintendo as a major player in the video game industry and led to sequels, spin-offs, and the rise of Mario as a central figure in gaming culture.
+This game also introduced Nintendo’s famous character Mario, who was called “Jumpman” in the game. It was Nintendo’s first major worldwide hit.
 
-The game’s design philosophy—simple controls, escalating challenge, and stage-based levels—became a model for many later platform games, including Sonic 3D Blast, Crash Bandicoot, and even early entries like Kirby’s Dream Land, demonstrating the lasting influence of its mechanics on the evolution of the genre.
+In 1982, Universal Studios sued Nintendo, claiming the game copied the movie King Kong. Nintendo decided to fight the lawsuit. Attorney John Kirby helped prove that the story of King Kong was already in the public domain. Judge Robert W. Sweet ruled in Nintendo’s favor and ordered Universal to pay Nintendo $1.8 million in legal fees. After winning the case, Nintendo rewarded Kirby with a sailboat named “Donkey Kong” and gave him special rights to use the name for sailboats.
 
+Because of Donkey Kong’s success, Nintendo of America grew rapidly. This success helped the company release the Nintendo Entertainment System in the U.S. in 1985 and later develop the popular Super Mario series. The arcade game also had two sequels: Donkey Kong Jr. and Donkey Kong 3.
 
 
 ## Original creators
