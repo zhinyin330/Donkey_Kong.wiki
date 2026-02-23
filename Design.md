@@ -1,4 +1,4 @@
-## **Content**
+## **Page content**
 ***
 * [Narrative structure](#narrative-structure)
 * [Analysis of the level](#analysis-of-each-level)
