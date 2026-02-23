@@ -4,7 +4,7 @@
 [Sound effects: Effects list](sound-effects:-effects-list)
 | Level | Music | Image of when it starts |
 | ------------- | ------------- | ------------- | 
-| Game Start | [ Game Start ](https://nu.vgmtreasurechest.com/soundtracks/donkey-kong-arcade/mthhozdv/01.%20Game%20Startup.mp3) | 
+| Game Start | [Game Start](https://nu.vgmtreasurechest.com/soundtracks/donkey-kong-arcade/mthhozdv/01.%20Game%20Startup.mp3) | 
 | Insert Coin| 
 | Stage Introduction 1 | 
 | Stage Introduction 2 | 
