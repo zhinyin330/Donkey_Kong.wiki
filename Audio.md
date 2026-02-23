@@ -2,7 +2,7 @@
 # Page content
 [Game music](game-music)
 [Sound effects: Effects list](sound-effects:-effects-list)
-1.游戏启动![alt](https://nu.vgmtreasurechest.com/soundtracks/donkey-kong-arcade/Donkey%20Kong%20Title%20Screen.png
+1.游戏启动![alt](https://nu.vgmtreasurechest.com/soundtracks/donkey-kong-arcade/Donkey%20Kong%20Title%20Screen.png)
 2.投入硬币
 3.阶段介绍 1
 4.阶段介绍 2
