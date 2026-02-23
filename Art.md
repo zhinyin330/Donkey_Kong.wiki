@@ -2,7 +2,7 @@
 ***
 * [Concept art](#concept_art)
 
-  - [Convers](#convers)
+  - [Covers](#covers)
 
 * [Level art](#level_art)
 
