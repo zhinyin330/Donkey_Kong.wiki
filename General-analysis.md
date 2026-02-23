@@ -65,8 +65,7 @@ The game was also released for the Atari 2600 in North America in July 1982. Bec
 In Japan, Donkey Kong was released for the Family Computer (Famicom) on July 15, 1983. It was one of the system’s three launch titles, along with Donkey Kong Jr. and Popeye.
 
 Later, it was released for the Nintendo Entertainment System in North America on June 1, 1986, and in Europe on October 15, 1986. Although these versions were close to the arcade original, they removed the second stage (50m level) and some cutscenes due to limited cartridge memory.
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Game-and-watch-ball.png" width="300">
-
+![alt](https://upload.wikimedia.org/wikipedia/commons/9/96/Game-and-watch-ball.png)
 ## History of versions
 sdfghnmjujyhgt
 
