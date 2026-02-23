@@ -35,13 +35,13 @@ In essence, Crash Bandicoot takes the experimental 3D perspective of Sonic 3D Bl
 <img src="https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png" width="300">
 
 # History of the game 
-Donkey Kong was created after Shigeru Miyamoto was asked by Nintendo to redesign a poorly selling arcade game called Radar Scope for the American market. The new game became a huge success and was one of the best-selling arcade machines of its time. It helped Nintendo become a major company in the video game industry.
+Donkey Kong was created after [Shigeru Miyamoto](https://es.wikipedia.org/wiki/Shigeru_Miyamoto) was asked by Nintendo to redesign a poorly selling arcade game called Radar Scope for the American market. The new game became a huge success and was one of the best-selling arcade machines of its time. It helped Nintendo become a major company in the video game industry.
 
 This game also introduced Nintendo’s famous character Mario, who was called “Jumpman” in the game. It was Nintendo’s first major worldwide hit.
 
 In 1982, Universal Studios sued Nintendo, claiming the game copied the movie King Kong. Nintendo decided to fight the lawsuit. Attorney John Kirby helped prove that the story of King Kong was already in the public domain. Judge Robert W. Sweet ruled in Nintendo’s favor and ordered Universal to pay Nintendo $1.8 million in legal fees. After winning the case, Nintendo rewarded Kirby with a sailboat named “Donkey Kong” and gave him special rights to use the name for sailboats.
 
-Because of Donkey Kong’s success, Nintendo of America grew rapidly. This success helped the company release the Nintendo Entertainment System in the U.S. in 1985 and later develop the popular Super Mario series. The arcade game also had two sequels: Donkey Kong Jr. and Donkey Kong 3.
+Because of Donkey Kong’s success, Nintendo of America grew rapidly. This success helped the company release the Nintendo Entertainment System in the U.S. in 1985 and later develop the popular Super Mario series. The arcade game also had two sequels:[Donkey Kong Jr.](https://donkeykong.fandom.com/wiki/Donkey_Kong_Jr.) and [Donkey Kong 3](https://donkeykong.fandom.com/wiki/Donkey_Kong_3).
 
 
 ## Original creators
