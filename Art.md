@@ -1,12 +1,12 @@
 ## **Page content**
 ***
-* [Concept art](#concept_art)
+* [Concept art](#concept-art)
 
   - [Covers](#covers)
 
-* [Level art](#level_art)
+* [Level art](#level-art)
 
-  - [Stage 1](#stage_1)
+  - [Stage 1](#stage-1)
   - 
 
 ## **Concept art**
@@ -36,7 +36,28 @@ Nintendo also used it to promote their video game.
 ***
 The level design in Donkey Kong 1981 is essential because it combines aesthetics and functionality. It not only constructs the visual space but also guides the player, communicates rules, and creates challenge.
 
-### **Stage 1**
+The game consists of 4 different boards, which you play in a different order, depending on what level you are on. And here we have the a list:
+| Level 1 | Level 2 | Level 3  | Level 4 |
+| ------------- | ------------- | ------------- | ------------- |
+| Bent Girders  | Bent Girders | Bent Girders  | Bent Girders |
+| The Long Fall | Elevators | Pie Factory  | Pie Factory |
+| ------------- | The Long Fall | Elevators | Elevators |
+| ------------- | ------------- | The Long Fall | The Long Fall |
+
+
+### **Board 1: Bent Girders**
 ***
+The game begins on the first level, set in a construction yard. At the top are Donkey Kong and Pauline, while between them and Mario lies a structure of slanted girders and ladders. Donkey Kong has bent the girders so he can roll barrels downward, making it harder for Mario to reach Pauline.
+
+As soon as the player gains control, it is important to move right immediately, since Donkey Kong drops a barrel at once. That barrel activates the oil drum at the bottom, creating a fire enemy that will chase Mario throughout the stage. The player must quickly advance, climb usable ladders, and avoid broken ones that cannot be used.
+
+On the second platform, the player can choose to grab the hammer (which allows Mario to smash barrels and defeat the fire enemy for extra points), take the middle ladder (risking incoming barrels), or use the ladder at the far end. The hammer is useful for scoring but requires careful timing.
+
+As Mario climbs higher, he must jump over barrels to earn points and avoid obstacles. Another hammer appears near the top, helping clear a safer path before the final ascent.
+
+When Mario finally reaches Pauline, Donkey Kong kidnaps her again, leading to a repeated version of the stage with increased difficulty. In later cycles, barrels move faster, behave more unpredictably, and are thrown in more varied directions.
+
+<img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/B1.png" width="300" height= "450">
+
 
 
