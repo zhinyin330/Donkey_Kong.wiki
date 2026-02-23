@@ -28,7 +28,7 @@ The game gained attention for its blend of 2D sprites and pre-rendered 3D visual
 <img src="https://upload.wikimedia.org/wikipedia/en/3/36/Sonic3D.jpg" width="300">
 
 * [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
-Crash Bandicoot (1996), developed by Naughty Dog and published by Sony Computer Entertainment, is a 3D platformer where players control Crash as he navigates linear, obstacle-filled levels. The main gameplay focuses on running, jumping, and spinning to defeat enemies, avoid traps, and collect Wumpa fruit. 
+Crash Bandicoot (1996), developed by Naughty Dog and published by Sony Computer Entertainment, is a 3D platformer where players control Crash as he navigates linear, obstacle-filled levels. The main gameplay focuses on running, jumping, and spinning to defeat enemies, avoid traps, and collect Wumpa fruit.  
 Compared to Sonic 3D Blast, Crash Bandicoot focuses on fully 3D linear levels rather than isometric, angled stages. While Sonic 3D Blast emphasized exploration and guiding Flickies through maze-like platforms, Crash Bandicoot refines the platforming mechanics by offering tighter controls, faster-paced movement, and more precise jumps in fully 3D environments.  
 In essence, Crash Bandicoot takes the experimental 3D perspective of Sonic 3D Blast and advances it into a more polished, action-oriented 3D platforming experience, while retaining the jump-and-avoid heritage traced back to Donkey Kong.
 
@@ -39,7 +39,7 @@ Donkey Kong was created after [Shigeru Miyamoto](https://es.wikipedia.org/wiki/S
 
 This game also introduced Nintendo’s famous character Mario, who was called “Jumpman” in the game. It was Nintendo’s first major worldwide hit.
 
-In 1982, [Universal Pictures](https://es.wikipedia.org/wiki/Universal_Pictures) sued Nintendo, claiming the game copied the movie King Kong. Nintendo decided to fight the lawsuit. Attorney John Kirby helped prove that the story of King Kong was already in the public domain. Judge Robert W. Sweet ruled in Nintendo’s favor and ordered Universal to pay Nintendo $1.8 million in legal fees. After winning the case, Nintendo rewarded Kirby with a sailboat named “Donkey Kong” and gave him special rights to use the name for sailboats.
+In 1982, [Universal Pictures](https://es.wikipedia.org/wiki/Universal_Pictures) sued Nintendo, claiming the game copied the movie [King Kong](https://en.wikipedia.org/wiki/King_Kong_(1933_film)). Nintendo decided to fight the lawsuit. Attorney John Kirby helped prove that the story of King Kong was already in the public domain. Judge Robert W. Sweet ruled in Nintendo’s favor and ordered Universal to pay Nintendo $1.8 million in legal fees. After winning the case, Nintendo rewarded Kirby with a sailboat named “Donkey Kong” and gave him special rights to use the name for sailboats.
 
 Because of Donkey Kong’s success, Nintendo of America grew rapidly. This success helped the company release the Nintendo Entertainment System in the U.S. in 1985 and later develop the popular Super Mario series. The arcade game also had two sequels:[Donkey Kong Jr.](https://donkeykong.fandom.com/wiki/Donkey_Kong_Jr.) and [Donkey Kong 3](https://donkeykong.fandom.com/wiki/Donkey_Kong_3).
 
