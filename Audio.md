@@ -5,7 +5,7 @@
 | Level | Music | Image of when it starts |
 | ------------- | ------------- | ------------- | 
 | Game Start | [Game Start](https://nu.vgmtreasurechest.com/soundtracks/donkey-kong-arcade/mthhozdv/01.%20Game%20Startup.mp3) |<img src="https://nu.vgmtreasurechest.com/soundtracks/donkey-kong-arcade/Donkey%20Kong%20Title%20Screen.png" width="100" height= "100">|
-| Stage Introduction 1 | [Stage Introduction 1](https://nu.vgmtreasurechest.com/soundtracks/donkey-kong-arcade/fzipzdtj/03.%20Stage%20Introduction%201.mp3)|![alt](url)
+| Stage Introduction 1 | [Stage Introduction 1](https://nu.vgmtreasurechest.com/soundtracks/donkey-kong-arcade/fzipzdtj/03.%20Stage%20Introduction%201.mp3)|<img src="https://nu.vgmtreasurechest.com/soundtracks/donkey-kong-arcade/DK1.jpg" width="100" height= "100">
 | Stage Introduction 2 | [text](url)
 | How High Can You Fly? (Game Start) | [text](url)
 | Stage 1 Blocks | [text](url)
