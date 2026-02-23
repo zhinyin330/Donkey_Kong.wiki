@@ -45,7 +45,10 @@ Because of Donkey Kong’s success, Nintendo of America grew rapidly. This succe
 
 
 ## Original creators
-dfdsf
+[Shigeru Miyamoto](https://nintendo.fandom.com/wiki/Shigeru_Miyamoto)
+
+
+![Shigeru Miyamoto](https://upload.wikimedia.org/wikipedia/commons/a/ae/Shigeru_Miyamoto_20150610_%28cropped%29.jpg)
 ## Release date
 dfgbhn
 ## History of versions
