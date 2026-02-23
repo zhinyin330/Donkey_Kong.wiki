@@ -6,7 +6,7 @@
 
 * [Level art](#level-art)
 
-  - [Board 1: Bent Girders](#board-1:-bent-girders)
+  - [Board 1 Bent Girders](#board-1-bent-girders)
   - 
 
 ## **Concept art**
@@ -45,7 +45,7 @@ The game consists of 4 different boards, which you play in a different order, de
 | ------------- | ------------- | The Long Fall | The Long Fall |
 
 
-### **Board 1: Bent Girders**
+### **Board 1 Bent Girders**
 ***
 The game begins on the first level, set in a construction yard. At the top are Donkey Kong and Pauline, while between them and Mario lies a structure of slanted girders and ladders. Donkey Kong has bent the girders so he can roll barrels downward, making it harder for Mario to reach Pauline.
 
@@ -59,5 +59,6 @@ When Mario finally reaches Pauline, Donkey Kong kidnaps her again, leading to a 
 
 <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/B1.png" width="300" height= "450">
 
-
+### **Board 2 Elevetors**
+***
 
