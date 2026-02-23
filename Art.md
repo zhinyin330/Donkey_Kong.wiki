@@ -1,12 +1,12 @@
 ## **Page content**
 ***
-* [Concept art](#concept art)
+* [Concept art](#concept_art)
 
   - [Covers](#covers)
 
-* [Level art](#level art)
+* [Level art](#level_art)
 
-  - [Stage 1](#stage 1)
+  - [Stage 1](#stage_1)
   - 
 
 ## **Concept art**
