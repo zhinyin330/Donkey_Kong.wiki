@@ -56,7 +56,16 @@ Because of his creativity and influence, fans often call him the “Stan Lee” 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Shigeru_Miyamoto_20150610_%28cropped%29.jpg" width="300">
 
 ## Release
+The arcade version of Donkey Kong was first released for the [Game & Watch](https://en.wikipedia.org/wiki/Game_%26_Watch) in Japan on June 3, 1982.
 
+Coleco bundled Donkey Kong with the ColecoVision when the console launched in July 1982. This version was more accurate to the arcade game than many earlier home versions.
+
+The game was also released for the Atari 2600 in North America in July 1982. Because of the console’s hardware limits, this version had simpler graphics and sound, but the main gameplay remained the same.
+
+In Japan, Donkey Kong was released for the Family Computer (Famicom) on July 15, 1983. It was one of the system’s three launch titles, along with Donkey Kong Jr. and Popeye.
+
+Later, it was released for the Nintendo Entertainment System in North America on June 1, 1986, and in Europe on October 15, 1986. Although these versions were close to the arcade original, they removed the second stage (50m level) and some cutscenes due to limited cartridge memory.
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Game-and-watch-ball.png" width="300">
 
 ## History of versions
 sdfghnmjujyhgt
