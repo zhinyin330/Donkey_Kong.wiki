@@ -7,9 +7,7 @@
 * [Level art](#level_art)
 
   - [Stage 1](#stage_1)
-  - [Stage 2](#stage_2)
-  - [Stage 3](#stage_3)
-  - [Stage 4](#stage_4)
+  - 
 
 ## **Concept art**
 ***
