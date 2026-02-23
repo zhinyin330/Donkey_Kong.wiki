@@ -6,7 +6,7 @@
 
 * [Level art](#level-art)
 
-  - [Stage 1](#stage-1)
+  - [Board 1: Bent Girders](#board-1:-bent-girders)
   - 
 
 ## **Concept art**
