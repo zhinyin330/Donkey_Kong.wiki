@@ -5,7 +5,7 @@
 2. [Similar games](#similar-games)
 3. [History of the game](#history-of-the-game)
    - [Original creators](#original-creators)
-   - [Release date](#release-date)
+   - [Release](#release)
    - [History of versions](#history-of-versions)
 4. [External Links](#external-links)
 
@@ -55,8 +55,9 @@ Because of his creativity and influence, fans often call him the “Stan Lee” 
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Shigeru_Miyamoto_20150610_%28cropped%29.jpg" width="300">
 
-## Release date
-dfgbhn
+## Release
+
+
 ## History of versions
 sdfghnmjujyhgt
 
