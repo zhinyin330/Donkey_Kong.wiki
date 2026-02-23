@@ -39,7 +39,7 @@ Donkey Kong was created after [Shigeru Miyamoto](https://es.wikipedia.org/wiki/S
 
 This game also introduced Nintendo’s famous character Mario, who was called “Jumpman” in the game. It was Nintendo’s first major worldwide hit.
 
-In 1982, Universal Studios sued Nintendo, claiming the game copied the movie King Kong. Nintendo decided to fight the lawsuit. Attorney John Kirby helped prove that the story of King Kong was already in the public domain. Judge Robert W. Sweet ruled in Nintendo’s favor and ordered Universal to pay Nintendo $1.8 million in legal fees. After winning the case, Nintendo rewarded Kirby with a sailboat named “Donkey Kong” and gave him special rights to use the name for sailboats.
+In 1982, [Universal Pictures](https://es.wikipedia.org/wiki/Universal_Pictures) sued Nintendo, claiming the game copied the movie King Kong. Nintendo decided to fight the lawsuit. Attorney John Kirby helped prove that the story of King Kong was already in the public domain. Judge Robert W. Sweet ruled in Nintendo’s favor and ordered Universal to pay Nintendo $1.8 million in legal fees. After winning the case, Nintendo rewarded Kirby with a sailboat named “Donkey Kong” and gave him special rights to use the name for sailboats.
 
 Because of Donkey Kong’s success, Nintendo of America grew rapidly. This success helped the company release the Nintendo Entertainment System in the U.S. in 1985 and later develop the popular Super Mario series. The arcade game also had two sequels:[Donkey Kong Jr.](https://donkeykong.fandom.com/wiki/Donkey_Kong_Jr.) and [Donkey Kong 3](https://donkeykong.fandom.com/wiki/Donkey_Kong_3).
 
