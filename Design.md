@@ -6,17 +6,13 @@
 * [Mechanics](#mechanics)
 * [Controls](#controls)
 
-
-
 ## **Narrative structure**
-***
 DONKEY KONG is a simple story where there is a hero who saves the princess form the villain like the typical fairy tales. Our protagonist, Mario, must rescue a damsel in distress named Pauline from a giant ape named Donkey Kong. The villain taunts Mario by capturing Pauline again and again, forcing Mario to continue his rescue mission across several increasingly difficult stages.
 
 <img src="https://m.media-amazon.com/images/M/MV5BODM2NjZkZWEtZDZmNC00ZDg3LTgzNGItYmI0ZjllYjJiMTBjXkEyXkFqcGc@._V1_.jpg" width="300" height= "300">
 
 
 ## **Analysis of the level**
-***
 The game has four levels in total, but because of the limited storage space on the early NES cartridges, it was only 3 board to play. Later, they finaly add the fourth. To get the highest score, the player has to prioritize high-risk actions such as jumping over barrels, destroying obstacles with the hammer or collecting objects. Below we explain in more detail.
 
 **Characters**
@@ -36,11 +32,9 @@ The game has four levels in total, but because of the limited storage space on t
 | <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/lost_items3.png" width="100" height= "100"> <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/lost_items1.png" width="100" height= "100"> <img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/lost_items2.png" width="100" height= "100"> | Lost items from Pauline  | By collecting it, the player earns additional points. | 
 
 ## **Gameplay**
-***
 The objective is to climb a platform structure, dodging obstacles, until you reach the top where Pauline is, while Donkey Kong throws hazards to stop you. You'll have to complete 4 levels.
 
 ## **Mechanics**
-***
 ***Movement***
 
 The player controls Jumpman, who can: move left and right, climb up and down stairs and jump to avoid enemies and obstacles.
@@ -58,9 +52,8 @@ The game progresses through different phases with distinct structures. After com
 The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, the game ends and shows the final puntuation. The player earns points for: jumping over obstacles, collecting items and completing the level quickly (time remaining bonus).
 
 ## **Controls**
-***
 In the original arcade version of Donkey Kong, the player has 5 control inputs in total: 4-Way Joystick that allows you to go left, right, up (climb stairs) and down (descend stairs). The joystick is a 4-way type so it does not support diagonal movements. And a button that allows the character jumps.
 
 ***
-Go [up](#page-content) or return [home](https://github.com/zhinyin330/Donkey_Kong/wiki)
+> Go [up](#page-content) or return [home](https://github.com/zhinyin330/Donkey_Kong/wiki)
 
