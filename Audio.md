@@ -1,5 +1,6 @@
+## Page content
 ***
-# Page content
+# Game
 [Game music](game-music)
 [Sound effects: Effects list](sound-effects:-effects-list)
 | Level | Music | Image of when it starts |
@@ -24,6 +25,3 @@ Falling
 Bonus
 Dead
 Hammer Kill
-# Game music 
-
-https://downloads.khinsider.com/game-soundtracks/album/donkey-kong-arcade
