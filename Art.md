@@ -7,7 +7,9 @@
 * [Level art](#level-art)
 
   - [Board 1 Bent Girders](#board-1-bent-girders)
-  - 
+  - [Board 2 Elevetors](#board-2-elevetors)
+  - [Board 3 Pie Factory](#board-3-pie-factory)
+  - [Board 4 The Long Fall](#board-4-the-long-fall)
 
 ## **Concept art**
 ***
@@ -61,4 +63,23 @@ When Mario finally reaches Pauline, Donkey Kong kidnaps her again, leading to a 
 
 ### **Board 2 Elevetors**
 ***
+This level features elevators, ladders, moving platforms, fireballs, and a constant stream of bouncing springs. You begin on the left side, ride an upward elevator, and carefully time your jumps to avoid flames and getting crushed. Then you take a downward elevator and climb a series of platforms and ladders while dodging fast-moving springs. Precise timing is essential to avoid being hit. After reaching the top platform, Donkey Kong grabs Pauline, and the game moves to the next level.
 
+<img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/B2.png" width="300" height= "450">
+
+### **Board 3 Pie Factory**
+***
+You begin on the bottom level and climb the first ladder, avoiding the pies moving along the conveyor belts and the many fireballs. Head to the central safe platform, and if needed, grab the hammer for protection. Then make your way to the right side, climb onto the next conveyor, and use the moving ladder—being careful not to climb while Donkey Kong is directly above. Once you reach the top platform, Donkey Kong grabs Pauline again.
+
+<img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/B3.png" width="300" height= "450">
+
+### **Board 4 The Long Fall**
+***
+You begin at the bottom while Donkey Kong and Pauline wait at the top. The goal is to remove the yellow blocks so Donkey Kong loses his support and falls.
+
+The player has to climb up and take out the blocks one by one on the right side, then continue upward while avoiding the fireballs. As more flames appear, try removing blocks in a way that keeps them trapped on the middle platform, making it safer to move. Once all the necessary blocks are gone, Donkey Kong falls, you rescue Pauline, and the game loops back to the first stage.
+
+<img src="https://raw.githubusercontent.com/zhinyin330/Donkey_Kong/refs/heads/main/B4.png" width="300" height= "450">
+
+***
+> Go [up](#page-content) or return [home](https://github.com/zhinyin330/Donkey_Kong/wiki)
