@@ -1,4 +1,4 @@
-## *Donkey Kong*
+## Donkey Kong
 ***
 Donkey Kong was devoluped by [Shigeru Miyamoto](https://nintendo.fandom.com/es/wiki/Shigeru_Miyamoto) and was released by [Nintendo](https://www.nintendo.com/es-es/?srsltid=AfmBOoqJX022WvXldqQAq7wHnZ1R6FPDNBb8WP2TRNa5FBPfXJpJYBvP) in 1981 for arcade machines.
 
@@ -8,7 +8,7 @@ It was one of the earliest platform games and marked the first appearance of Mar
 
 ![alt](https://static.wikia.nocookie.net/mario/images/8/8e/Jumpman_y_donkey_kong.png/revision/latest?cb=2017032422125https://github.com/zhinyin330/Donkey_Kong/wiki/_new9&path-prefix=es)
 
-## *Team members*
+## Team members
 Zhiyi Zhou
 > Code
 > [zhinyin330](url)
@@ -25,7 +25,7 @@ Daniel Cepas
 > Managment
 > [(...)](url)
 
-## *Index*
+## Index
 1. [General analysis](url)
 2. [Design](url)
 3. [UI](url)
